@@ -9,8 +9,8 @@ Below are the objects that could be included on the implementation of the game. 
 `Unit (name, increaseRatio, prevUnit, isPoint, parentSpace)`
 
 * If `prevUnit` is null, then the first generator costs 10 units. Otherwise it costs 1000000 `prevUnit`s.
-* The generators after the first unlock when the previous one is bought and costs 10^(n+1) units.
-* Each generator creates 0.1*(10*`increaseRatio`)^(n-1) units every second, where n is 1 on the first generator, 2 on the second generator, etc.
+* The generators after the first unlock when the previous one is bought and costs 10^(n+1) units, where n is 1 on the first generator, 2 on the second generator, etc.
+* Each generator creates 0.1*(10*`increaseRatio`)^(n-1) units every second.
 * If `isPoint` is true, the 11th or later generators of this unit also create 10^(n-17) thoughts of `parentSpace` every second.
 
 ### Examples
